@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+.editor {
+    caret-color: #e85d04;
+    caret-shape: block;
+    scrollbar-width: none;
+}
+
+.editor::-webkit-scrollbar {
+    display: none;
+}
+
+/* Ensure empty lines/divs created by Enter have visible height for the caret */
+.editor div:empty,
+.editor br {
+    min-height: 1.8em;
+}
+
+[data-imperfect] {
+    display: inline-block;
+    transition: none;
+    transform-origin: center bottom;
+    will-change: transform;
+    vertical-align: baseline;
+}
